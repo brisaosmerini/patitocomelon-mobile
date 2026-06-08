@@ -149,22 +149,24 @@ function crearObjeto(){
 
         const duckRect =
         duck.getBoundingClientRect();
-        const duckRect = duck.getBoundingClientRect();
-        const duckHitbox = {
-            left: duckRect.left + 35,
-            right: duckRect.right - 35,
-            top: duckRect.top + 25,
-            bottom: duckRect.bottom - 25
-};
 
         const itemRect =
         item.getBoundingClientRect();
 
-         if(
-            duckHitbox.left < itemRect.right &&
-            duckHitbox.right > itemRect.left &&
-            duckHitbox.top < itemRect.bottom &&
-            duckHitbox.bottom > itemRect.top
+        if(
+
+            duckRect.left <
+            itemRect.right &&
+
+            duckRect.right >
+            itemRect.left &&
+
+            duckRect.top <
+            itemRect.bottom &&
+
+            duckRect.bottom >
+            itemRect.top
+
         ){
 
             if(

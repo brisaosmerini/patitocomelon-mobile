@@ -1,11 +1,3 @@
-@font-face{
-    font-family: 'ComicNeueOffline';
-    src: url('ComicNeue-Regular.ttf');
-}
-
-*{
-    font-family:'ComicNeueOffline';
-}
 *{
     margin:0;
     padding:0;
